@@ -407,6 +407,19 @@ class SchdOnboardings:
     def ensure_blueprints(self):
         return ensure_extension_blueprints(self.config, module_file=__file__)
 
+    def describe(self, payload=None):
+        return {
+            "success": True,
+            "action": "describe",
+            "output": {
+                "described": True,
+                "handler": "schd_onboardings",
+                "roles": ["admin"],
+                "title": "Schd onboardings",
+                "description": "Install Schd into a portfolio and assign the first team.",
+            },
+        }
+
     def run(self,payload):
         
         results = []

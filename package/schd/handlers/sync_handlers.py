@@ -48,6 +48,7 @@ class SyncHandlers:
             "output": {
                 "described": True,
                 "handler": "sync_handlers",
+                "roles": ["operator", "admin"],
                 "title": "Sync handler catalog",
                 "description": (
                     "Read every extension handlers_config.json, call each handler describe(), "
