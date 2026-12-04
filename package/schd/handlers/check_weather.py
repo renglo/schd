@@ -58,6 +58,19 @@ def _get_json(url: str, params: dict[str, Any]) -> dict[str, Any]:
 
 
 class CheckWeather:
+    def describe(self, payload=None):
+        return {
+            "success": True,
+            "action": "describe",
+            "output": {
+                "described": True,
+                "handler": "check_weather",
+                "roles": ["operator", "admin"],
+                "title": "Check weather",
+                "description": "Fetch the current weather for a scheduled demo job.",
+            },
+        }
+
     def run(self, payload):
         payload = payload or {}
         extra = payload.get("handler_payload")
