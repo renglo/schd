@@ -1,9 +1,6 @@
 {
   "name": "@renglo/schd",
   "version": "0.0.11-rc.1",
-  "renglo": {
-    "platform": "0.1.19"
-  },
   "license": "MIT",
   "type": "module",
   "main": "./schd.tsx",

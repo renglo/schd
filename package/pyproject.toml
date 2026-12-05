@@ -28,5 +28,5 @@ packages = ["schd", "schd.handlers", "schd.lib"]
 schd = ["blueprints/*.json"]
 
 [tool.renglo]
-platform = "0.1.19"
+platform = "0.1.18"
 
