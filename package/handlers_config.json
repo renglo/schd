@@ -1,5 +1,6 @@
 {
   "handlers": {
+    "ping": "schd.handlers.ping.Ping",
     "check_weather": "schd.handlers.check_weather.CheckWeather",
     "initialize_extension": "schd.handlers.initialize_extension.InitializeExtension",
     "schd_onboardings": "schd.handlers.schd_onboardings.SchdOnboardings",
